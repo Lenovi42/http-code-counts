@@ -3,6 +3,8 @@ import sys
 counts = {}
 
 for line in sys.stdin:
+    if not line.strip():
+        continue
     code = int(line)
     if code in counts:
         counts[code] += 1
